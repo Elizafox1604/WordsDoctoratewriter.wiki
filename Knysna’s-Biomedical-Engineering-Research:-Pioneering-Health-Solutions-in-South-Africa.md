@@ -1,3 +1,4 @@
+![](https://qph.cf2.quoracdn.net/main-qimg-bd073b6af97165abe35f208857c39fbd)
 Johannesburg is a city characterized by rapid development and an active academic environment; thus, the city is very fertile for any state-of-the-art biomedical engineering research. It is through the integration of engineering principles into medical and biological sciences that researchers in Johannesburg are able to address world healthcare problems and contribute toward scientific advancement.
 
 For excellence in their work, tailored services are offered to provide professional biomedical engineering research topics in Johannesburg, along with complete research support.
